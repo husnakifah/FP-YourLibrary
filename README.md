@@ -52,3 +52,15 @@ Tambahan di luar rancangan awal: `config/helpers.php`, `DashboardController.php`
 - Semua output lewat `e()` (`htmlspecialchars`) untuk mencegah XSS.
 - Validasi di sisi klien (`assets/js/app.js`) **dan** di sisi server.
 - Penjaga akses per rute: `public`, `guest`, `auth`, `member`, `admin`.
+
+## Tampilan Antarmuka Pengguna (Dashboard UI)
+
+### Halaman Login
+![Halaman Login](ui/Login.png)
+
+### Landing Page
+![Landing Page](ui/Landing%20page.png)
+
+### Detail Buku Publik
+![Detail Buku Publik](ui/Detail%20Buku%20·%20Publik.png)
+
