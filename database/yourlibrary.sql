@@ -1,11 +1,3 @@
--- YourLibrary: database SEMENTARA untuk mencoba aplikasi.
--- Ganti dengan skema final dari anggota tim database.
--- Peringatan: skrip ini menghapus database "yourlibrary" lalu membuatnya ulang.
---
--- Akun contoh:
---   Admin   : admin@yourlibrary.test  / admin123
---   Anggota : member@yourlibrary.test / member123
-
 DROP DATABASE IF EXISTS yourlibrary;
 CREATE DATABASE yourlibrary CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE yourlibrary;
